@@ -1,0 +1,330 @@
+{
+ "schema": "tt-med/reference-manifest/v2",
+ "port": "monai-pack-p150/swin",
+ "port_commit": "1273bd436c5313275a545891e597481696354e93",
+ "host": {
+  "label": "wavefive-r7-9700x",
+  "cpu": "AMD Ryzen 7 9700X 8-Core Processor",
+  "os": "Linux 7.0.0-44-generic",
+  "python": "3.12.12",
+  "torch": "2.11.0+cpu",
+  "numpy": "1.26.4",
+  "aten_cpu_capability": "AVX2",
+  "torch_threads": 8,
+  "interop_threads": 16,
+  "mkl": true,
+  "mkldnn": true,
+  "env": {
+   "ATEN_CPU_CAPABILITY": "avx2",
+   "MKL_CBWR": "AVX2,STRICT",
+   "ONEDNN_MAX_CPU_ISA": "AVX2",
+   "OMP_NUM_THREADS": "8",
+   "MKL_NUM_THREADS": "8"
+  },
+  "deviations": []
+ },
+ "entries": [
+  {
+   "role": "fp32",
+   "sample": "msd:spleen_7:A:logits",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/swin/fp32/msd_spleen_7_A.pt",
+   "sha256": "a013abe46c3a6e75b234e53da5099bac3f698a866c081203929c54fdd0afe04d",
+   "bytes": 49630109,
+   "tensor_sha256": "e1c33a46616fd29bb6da3f1222d7b5cfbe31a503e81518367edf8f473e711a18"
+  },
+  {
+   "role": "fp32",
+   "sample": "msd:spleen_7:A:hs4",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/swin/fp32/msd_spleen_7_A.pt",
+   "sha256": "a013abe46c3a6e75b234e53da5099bac3f698a866c081203929c54fdd0afe04d",
+   "bytes": 49630109,
+   "tensor_sha256": "72b3c3140e28f572930e48a09462d5286fe2a55c7c9a766205820f1321fa6ea6"
+  },
+  {
+   "role": "fp32",
+   "sample": "msd:spleen_7:B:logits",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/swin/fp32/msd_spleen_7_B.pt",
+   "sha256": "f3a9c7375c632b8435b38ee42b2971b8ff2e3a2f006adff3419aa87726a20ebc",
+   "bytes": 49630109,
+   "tensor_sha256": "dde7cf3e03db1988a88220a54d8b516adac6108561918e9f46c67b39c1b4021e"
+  },
+  {
+   "role": "fp32",
+   "sample": "msd:spleen_7:B:hs4",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/swin/fp32/msd_spleen_7_B.pt",
+   "sha256": "f3a9c7375c632b8435b38ee42b2971b8ff2e3a2f006adff3419aa87726a20ebc",
+   "bytes": 49630109,
+   "tensor_sha256": "ed596f6e018b32ca2090c3698314f96223695189b688416d03678fef52d788e1"
+  },
+  {
+   "role": "fp32",
+   "sample": "msd:spleen_11:A:logits",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/swin/fp32/msd_spleen_11_A.pt",
+   "sha256": "16806a05751302244cc9effc282c457c42e7ca0599ed4f2cd48cd57f3f229cbf",
+   "bytes": 49630117,
+   "tensor_sha256": "abf61a3ae9d9492a4457b2ddf1cf62f9bdd6e964b63fb0f51ac3c07b31feeb36"
+  },
+  {
+   "role": "fp32",
+   "sample": "msd:spleen_11:A:hs4",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/swin/fp32/msd_spleen_11_A.pt",
+   "sha256": "16806a05751302244cc9effc282c457c42e7ca0599ed4f2cd48cd57f3f229cbf",
+   "bytes": 49630117,
+   "tensor_sha256": "f172e8fd8cbac2f9876af6078c1520d2f1b70b52f4e8780c266a90bad05c20d0"
+  },
+  {
+   "role": "fp32",
+   "sample": "msd:spleen_11:B:logits",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/swin/fp32/msd_spleen_11_B.pt",
+   "sha256": "0c7e8508b7aadaf1f2bb18470628af1555d570329e9e87837ba9826ac1e0b848",
+   "bytes": 49630117,
+   "tensor_sha256": "c28f047ef448f6c4c1c84c02e0b42ea8e627694c12c6f43d6e3d9c4ce473ab39"
+  },
+  {
+   "role": "fp32",
+   "sample": "msd:spleen_11:B:hs4",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/swin/fp32/msd_spleen_11_B.pt",
+   "sha256": "0c7e8508b7aadaf1f2bb18470628af1555d570329e9e87837ba9826ac1e0b848",
+   "bytes": 49630117,
+   "tensor_sha256": "9f2e7e24cd3397dbb290b5d874ceeae6a85118b88374b75786525141dee2cb2f"
+  },
+  {
+   "role": "fp32",
+   "sample": "totalseg:s0450:A:logits",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/swin/fp32/totalseg_s0450_A.pt",
+   "sha256": "7971121db3fb3cbf5a10247c13f887cd3fcf54407f8c74371992d94a6f135aac",
+   "bytes": 49630125,
+   "tensor_sha256": "d0102defc5f0441374b655351f9ddd2829234d984627dad4c21283eede8f7e63"
+  },
+  {
+   "role": "fp32",
+   "sample": "totalseg:s0450:A:hs4",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/swin/fp32/totalseg_s0450_A.pt",
+   "sha256": "7971121db3fb3cbf5a10247c13f887cd3fcf54407f8c74371992d94a6f135aac",
+   "bytes": 49630125,
+   "tensor_sha256": "4246cb2d9ff18390c2881071fb9195aedd57c02ddab51995ace65dc6192b2c72"
+  },
+  {
+   "role": "fp32",
+   "sample": "totalseg:s0450:B:logits",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/swin/fp32/totalseg_s0450_B.pt",
+   "sha256": "0a090115be874663053faae0a3cd709ef0161f22b77153dcc4e1f80c35d59281",
+   "bytes": 49630125,
+   "tensor_sha256": "ae944b482143285b7ef3e73b3867d6afce2715d5bdb7578ded2bb77c1ed77075"
+  },
+  {
+   "role": "fp32",
+   "sample": "totalseg:s0450:B:hs4",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/swin/fp32/totalseg_s0450_B.pt",
+   "sha256": "0a090115be874663053faae0a3cd709ef0161f22b77153dcc4e1f80c35d59281",
+   "bytes": 49630125,
+   "tensor_sha256": "62ab5b7651416038b1acd433858d8759ff2385b6f9f57614c51df6aa60a598ac"
+  },
+  {
+   "role": "bf16",
+   "sample": "msd:spleen_7:A:logits",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/swin/bf16/msd_spleen_7_A.pt",
+   "sha256": "cf70f42aee77fb08dadbc0f77477c698b6deb05bcbf09c27b83f9570a80393ef",
+   "bytes": 49630109,
+   "tensor_sha256": "9d32c564a5578cafdd33fb5ab5721a3df356a3acd44ac165499047af67064c2f"
+  },
+  {
+   "role": "bf16",
+   "sample": "msd:spleen_7:A:hs4",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/swin/bf16/msd_spleen_7_A.pt",
+   "sha256": "cf70f42aee77fb08dadbc0f77477c698b6deb05bcbf09c27b83f9570a80393ef",
+   "bytes": 49630109,
+   "tensor_sha256": "df728772c44098679aceb71845e67bfc57e4866d874028db7a4f44fcac6ad49f"
+  },
+  {
+   "role": "bf16",
+   "sample": "msd:spleen_7:B:logits",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/swin/bf16/msd_spleen_7_B.pt",
+   "sha256": "db2f396062f484e3303f5a70813b56ad3ce28996bc79a3e62b2990f84d7e0599",
+   "bytes": 49630109,
+   "tensor_sha256": "c271810af84725334dcf470f8d0305a380c433f0511be13fcb1aaaef1fe209e0"
+  },
+  {
+   "role": "bf16",
+   "sample": "msd:spleen_7:B:hs4",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/swin/bf16/msd_spleen_7_B.pt",
+   "sha256": "db2f396062f484e3303f5a70813b56ad3ce28996bc79a3e62b2990f84d7e0599",
+   "bytes": 49630109,
+   "tensor_sha256": "7ba2b3520ef62fc0cc073f8b424ecb6e0bb3141acb847e9c5d50990bad07ef7e"
+  },
+  {
+   "role": "bf16",
+   "sample": "msd:spleen_11:A:logits",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/swin/bf16/msd_spleen_11_A.pt",
+   "sha256": "7e3538323767e8f581b40b0238494b705aef388c9b67f32a3ef1b98c2007deff",
+   "bytes": 49630117,
+   "tensor_sha256": "1bfe167d30ea14cc24954cace106c6956b46a06ff876af707cf10a5be4a50634"
+  },
+  {
+   "role": "bf16",
+   "sample": "msd:spleen_11:A:hs4",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/swin/bf16/msd_spleen_11_A.pt",
+   "sha256": "7e3538323767e8f581b40b0238494b705aef388c9b67f32a3ef1b98c2007deff",
+   "bytes": 49630117,
+   "tensor_sha256": "cb384678fbb8830a481d3dd46e55e61ae302e6ee48cbf1ac1a86dff7cd276172"
+  },
+  {
+   "role": "bf16",
+   "sample": "msd:spleen_11:B:logits",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/swin/bf16/msd_spleen_11_B.pt",
+   "sha256": "a135eb9a56189ec53ffeb1a64161a3527def050b75c2a98ef4c4541f34a63dfa",
+   "bytes": 49630117,
+   "tensor_sha256": "896333a8e764bd03ee20f247e53c20f51a94d5e407d9b3466dcd77f6a749dfe4"
+  },
+  {
+   "role": "bf16",
+   "sample": "msd:spleen_11:B:hs4",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/swin/bf16/msd_spleen_11_B.pt",
+   "sha256": "a135eb9a56189ec53ffeb1a64161a3527def050b75c2a98ef4c4541f34a63dfa",
+   "bytes": 49630117,
+   "tensor_sha256": "5b0a47211c23010938a9b37628442b5fd7218f49665d3c57f2941bb38faa99bb"
+  },
+  {
+   "role": "bf16",
+   "sample": "totalseg:s0450:A:logits",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/swin/bf16/totalseg_s0450_A.pt",
+   "sha256": "93cb2495dd18a4386e23168b3b82b50023a7646d80a6545b6150116d0b390dbf",
+   "bytes": 49630125,
+   "tensor_sha256": "da4ba5acaaecee43105a91b101e31c376d1f53dfc5a7c4fbaa270ca757d10fb3"
+  },
+  {
+   "role": "bf16",
+   "sample": "totalseg:s0450:A:hs4",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/swin/bf16/totalseg_s0450_A.pt",
+   "sha256": "93cb2495dd18a4386e23168b3b82b50023a7646d80a6545b6150116d0b390dbf",
+   "bytes": 49630125,
+   "tensor_sha256": "4410c5b1c775710be0b4f1ac2e2f21ba7e80b9b4a55a02c5a27da59eb4d092cf"
+  },
+  {
+   "role": "bf16",
+   "sample": "totalseg:s0450:B:logits",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/swin/bf16/totalseg_s0450_B.pt",
+   "sha256": "17b715b87ace36c074c17d2069f7be938e4513fa45ec290df717f3aa067a35f5",
+   "bytes": 49630125,
+   "tensor_sha256": "024e7444d67d5ca48c7538fd3a4e3d0106928f6e4681341591e9ffd7f534c827"
+  },
+  {
+   "role": "bf16",
+   "sample": "totalseg:s0450:B:hs4",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/swin/bf16/totalseg_s0450_B.pt",
+   "sha256": "17b715b87ace36c074c17d2069f7be938e4513fa45ec290df717f3aa067a35f5",
+   "bytes": 49630125,
+   "tensor_sha256": "5727ff26f83c507bdd55a9ba81fe3e4943128fc24f999bc861f3d94fbf6259aa"
+  }
+ ],
+ "seconds": {
+  "fp32": {
+   "msd:spleen_7:A": 8.67895958700683,
+   "msd:spleen_7:B": 8.39605300599942,
+   "msd:spleen_11:A": 8.348658312053885,
+   "msd:spleen_11:B": 6.133253648993559,
+   "totalseg:s0450:A": 5.193113740009721,
+   "totalseg:s0450:B": 5.151115549961105
+  },
+  "bf16": {
+   "msd:spleen_7:A": 1267.9731681949925,
+   "msd:spleen_7:B": 1185.6003268019995,
+   "msd:spleen_11:A": 1303.1311045839684,
+   "msd:spleen_11:B": 1268.0092065859935,
+   "totalseg:s0450:A": 1148.4178480089759,
+   "totalseg:s0450:B": 988.4452920950134
+  }
+ },
+ "hosts": {
+  "fp32": {
+   "label": "wavefive-r7-9700x",
+   "cpu": "AMD Ryzen 7 9700X 8-Core Processor",
+   "os": "Linux 7.0.0-44-generic",
+   "python": "3.12.12",
+   "torch": "2.11.0+cpu",
+   "numpy": "1.26.4",
+   "aten_cpu_capability": "AVX2",
+   "torch_threads": 8,
+   "interop_threads": 16,
+   "mkl": true,
+   "mkldnn": true,
+   "env": {
+    "ATEN_CPU_CAPABILITY": "avx2",
+    "MKL_CBWR": "AVX2,STRICT",
+    "ONEDNN_MAX_CPU_ISA": "AVX2",
+    "OMP_NUM_THREADS": "8",
+    "MKL_NUM_THREADS": "8"
+   },
+   "deviations": []
+  },
+  "bf16": {
+   "label": "wavefive-r7-9700x",
+   "cpu": "AMD Ryzen 7 9700X 8-Core Processor",
+   "os": "Linux 7.0.0-44-generic",
+   "python": "3.12.12",
+   "torch": "2.11.0+cpu",
+   "numpy": "1.26.4",
+   "aten_cpu_capability": "AVX2",
+   "torch_threads": 8,
+   "interop_threads": 16,
+   "mkl": true,
+   "mkldnn": true,
+   "env": {
+    "ATEN_CPU_CAPABILITY": "avx2",
+    "MKL_CBWR": "AVX2,STRICT",
+    "ONEDNN_MAX_CPU_ISA": "AVX2",
+    "OMP_NUM_THREADS": "8",
+    "MKL_NUM_THREADS": "8"
+   },
+   "deviations": []
+  }
+ }
+}

@@ -1,0 +1,17 @@
+# device lines only; the full log also holds CPU timings
+# source: swin_tile_plain.log, sha256 3035dd7994362d12e6bd4971c0a0bfe8194ee099802604fc974f18134ab58dca
+# CPU timing spans removed from mixed lines; every other character copied unchanged
+# lines that hold only CPU timings are left out whole
+swin_tile 0: device 160.2 ms, host-to-host 174.7 ms, load 5.7
+swin_tile 1: device 159.8 ms, host-to-host 176.6 ms, load 5.7
+swin_tile 2: device 160.2 ms, host-to-host 176.1 ms, load 5.5
+swin_tile 3: device 159.9 ms, host-to-host 176.8 ms, load 5.5
+swin_tile 4: device 160.0 ms, host-to-host 176.1 ms, load 5.3
+{
+ "what": "swin_tile",
+ "cpu_label": "torch defaults (ATEN_CPU_CAPABILITY=None, MKL_CBWR=None, ONEDNN_MAX_CPU_ISA=None, OMP_NUM_THREADS=None, MKL_NUM_THREADS=None, aten_cpu_capability=AVX512)",
+ "median": {
+  "device_forward_s": 0.16000286804046482,
+  "host_to_host_s": 0.17612021695822477,
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "quiet_gate": {
+  "waited_s": 5.0,
+  "other_cores_last": 0.05
+ },
+ "tag": "check_swin",
+ "kind": "card",
+ "memory_max_mb": 11500,
+ "timeout_s": 900,
+ "command": [
+  "flock",
+  "-n",
+  "-E",
+  "75",
+  "~/.p150.lock",
+  "timeout",
+  "-k",
+  "30",
+  "900",
+  "systemd-run",
+  "--user",
+  "--scope",
+  "-q",
+  "-p",
+  "MemoryMax=11500M",
+  "-p",
+  "MemorySwapMax=0",
+  "nice",
+  "-n",
+  "10",
+  "bash",
+  "-c",
+  "cd ~/jobs/remeasure-2026-12-25/monai-pack-p150; source dev/env.sh; source $HOME/jobs/monai-pack/cases.env; export MONAI_PACK_BUNDLES=$HOME/data/monai-pack-p150; exec python -P ~/jobs/remeasure-2026-12-25/tools/mp_check.py swin ~/jobs/remeasure-2026-12-25/monai-pack-p150 ~/jobs/remeasure-2026-12-25/out/monai-pack/check_swin.json"
+ ],
+ "rc": 0,
+ "seconds": 63.1,
+ "before": {
+  "at": "2026-12-25T14:34:11+0900",
+  "loadavg": [
+   6.72,
+   7.6,
+   8.06
+  ],
+  "world_bf16": {
+   "unit": "active",
+   "processes": [
+    {
+     "pid": 1221279,
+     "cores_busy": 1.0,
+     "rss_mb": 9435
+    }
+   ]
+  },
+  "aiclk_mhz": 800,
+  "disk_free_gb": 164,
+  "mem_available_mb": 44551,
+  "card_holders": []
+ },
+ "after": {
+  "at": "2026-12-25T14:35:15+0900",
+  "loadavg": [
+   6.2,
+   7.35,
+   7.94
+  ],
+  "world_bf16": {
+   "unit": "active",
+   "processes": [
+    {
+     "pid": 1221279,
+     "cores_busy": 1.0,
+     "rss_mb": 9435
+    }
+   ]
+  },
+  "aiclk_mhz": 800,
+  "disk_free_gb": 163,
+  "mem_available_mb": 44282,
+  "card_holders": []
+ },
+ "telemetry": {
+  "samples": 125,
+  "aiclk_max_mhz": 1350,
+  "aiclk_fraction_at_1350": 0.92,
+  "other_cores_mean": 3.37,
+  "other_cores_p90": 5.67
+ },
+ "log_sha256": "76782af48adfbd6b974e624c4f3ba4ab04221021f20df548fb5e58ffbba72f7c",
+ "telemetry_sha256": "215b5d3cfea9f0783a5d0ee9fcb3bcbef885e4de538c2e3f327619514a6eb981"
+}

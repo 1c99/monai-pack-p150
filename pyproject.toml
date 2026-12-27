@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tt-monai-pack"
+version = "0.1.0"
+description = "MONAI Model Zoo Swin UNETR (BTCV) and 3D RetinaNet (lung nodules) on a Tenstorrent Blackhole p150a"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+dependencies = ["torch>=2.4", "numpy", "monai==1.6.2", "nibabel", "einops"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["code"]
+include = ["tt_monai_pack*"]
+
+[tool.setuptools.package-data]
+tt_monai_pack = ["_vendor/*.json", "_vendor/tt_med_common/kernels/*.cpp"]
+
+[tool.pytest.ini_options]
+testpaths = ["code/tt_monai_pack/tests"]
+markers = ["device: needs ttnn and a Tenstorrent device"]
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["packaging/evidence", "refs", "code/tt_monai_pack/_vendor"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
+ignore = ["E731", "E741"]
+
+[tool.ruff.lint.per-file-ignores]
+"**/tests/*.py" = ["E402"]
+"**/__init__.py" = ["F401"]

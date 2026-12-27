@@ -1,0 +1,18 @@
+start 2026-12-25T03:05:08+09:00 gate swin head 531a691dda62d7b515e74cf15e5bc958b69e1c7f
+2026-12-25 03:05:08 waiting for: flock ~/.p150.lock
+swin msd:spleen_7:A 1.90 s
+swin msd:spleen_7:B 0.49 s
+swin msd:spleen_11:A 0.52 s
+swin msd:spleen_11:B 0.50 s
+swin totalseg:s0450:A 0.50 s
+swin totalseg:s0450:B 0.49 s
+packaging/evidence/p150/wavefive-r7-9700x/m3/swin/device_run.json
+device rc=0 2026-12-25T03:05:20+09:00
+gate swin: PASS
+  swin/accurate/gate/logits_pcc            PASS         d=1.773e-05 e=2.302e-05 bound=4.453e-05 d_device 1.77321e-05 <= 1.5 * 2.30181e-05 + 1e-05
+  swin/accurate/gate/logits_nrmse          PASS         d=0.00613 e=0.006818 bound=0.01223 d_device 0.00613035 <= 1.5 * 0.00681777 + 0.002
+  swin/accurate/gate/hs4_pcc               PASS         d=4.139e-06 e=9.383e-06 bound=2.407e-05 d_device 4.13929e-06 <= 1.5 * 9.38331e-06 + 1e-05
+  swin/accurate/gate/hs4_nrmse             PASS         d=0.002877 e=0.004332 bound=0.008498 d_device 0.00287732 <= 1.5 * 0.00433202 + 0.002
+  swin/accurate/gate/label_agreement       PASS         d=0.0003321 e=0.0004502 bound=0.001675 d_device 0.000332114 <= 1.5 * 0.000450228 + 0.001
+  swin/accurate/gate/organ_dice            PASS         d=0.002348 e=0.003865 bound=0.006797 d_device 0.0023479 <= 1.5 * 0.00386477 + 0.001
+score rc=0 2026-12-25T03:05:40+09:00

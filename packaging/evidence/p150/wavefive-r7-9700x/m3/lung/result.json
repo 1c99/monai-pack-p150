@@ -1,0 +1,96 @@
+{
+ "gate": "lung",
+ "verdict": "PASS",
+ "port_commit_device": "15887fa7381ed49df4614d397004548a13019199",
+ "port_commit_refs": "1273bd436c5313275a545891e597481696354e93",
+ "manifest_problems": [],
+ "device_problem": null,
+ "device_metrics": {
+  "cls_logits_pcc": 0.9999528097590713,
+  "cls_logits_nrmse": 0.011331485422441228,
+  "box_reg_pcc": 0.9999761301562194,
+  "box_reg_nrmse": 0.007647201117070051,
+  "top100_prob_abs_err": 0.0016066651509807008
+ },
+ "bf16_metrics": {
+  "cls_logits_pcc": 0.9999730909590228,
+  "cls_logits_nrmse": 0.008728550505020005,
+  "box_reg_pcc": 0.9999907324088918,
+  "box_reg_nrmse": 0.0043515621911487485,
+  "top100_prob_abs_err": 0.0016136413686056589
+ },
+ "rows": [
+  {
+   "key": "lung/accurate/gate/cls_logits_pcc",
+   "verdict": "PASS",
+   "type": "similarity",
+   "d_device": 4.719024092869617e-05,
+   "e_ref": 2.6909040977241006e-05,
+   "bound": 5.036356146586151e-05,
+   "reason": "d_device 4.71902e-05 <= 1.5 * 2.6909e-05 + 1e-05"
+  },
+  {
+   "key": "lung/accurate/gate/cls_logits_nrmse",
+   "verdict": "PASS",
+   "type": "relative_error",
+   "d_device": 0.011331485422441228,
+   "e_ref": 0.008728550505020005,
+   "bound": 0.015092825757530006,
+   "reason": "d_device 0.0113315 <= 1.5 * 0.00872855 + 0.002"
+  },
+  {
+   "key": "lung/accurate/gate/box_reg_pcc",
+   "verdict": "PASS",
+   "type": "similarity",
+   "d_device": 2.3869843780555122e-05,
+   "e_ref": 9.267591108197415e-06,
+   "bound": 2.390138666229612e-05,
+   "reason": "d_device 2.38698e-05 <= 1.5 * 9.26759e-06 + 1e-05"
+  },
+  {
+   "key": "lung/accurate/gate/box_reg_nrmse",
+   "verdict": "PASS",
+   "type": "relative_error",
+   "d_device": 0.007647201117070051,
+   "e_ref": 0.0043515621911487485,
+   "bound": 0.008527343286723122,
+   "reason": "d_device 0.0076472 <= 1.5 * 0.00435156 + 0.002"
+  },
+  {
+   "key": "lung/accurate/gate/top100_prob_abs_err",
+   "verdict": "PASS",
+   "type": "abs_unitless",
+   "d_device": 0.0016066651509807008,
+   "e_ref": 0.0016136413686056589,
+   "bound": 0.004420462052908488,
+   "reason": "d_device 0.00160667 <= 1.5 * 0.00161364 + 0.002"
+  }
+ ],
+ "refs": {
+  "cls": {
+   "fp32": {
+    "status": "ok",
+    "tensor_sha256": "a25c90cb120951d7e56bd35058059cff2079b285cf578408f877645188d0ee76",
+    "reason": ""
+   },
+   "bf16": {
+    "status": "ok",
+    "tensor_sha256": "5877c8595201a842d6ec1783f4437e45feee53f1d023acc497c06a86330edd2b",
+    "reason": ""
+   }
+  },
+  "box": {
+   "fp32": {
+    "status": "ok",
+    "tensor_sha256": "02600c701e4cf14110ee43209ec5b3a391bceef7f9964003e944fedf8f0be510",
+    "reason": ""
+   },
+   "bf16": {
+    "status": "ok",
+    "tensor_sha256": "39b98c5a17792c0d71cd5f51ca49985b8215e34791c89b58e7afd7b06129958b",
+    "reason": ""
+   }
+  }
+ },
+ "scored": "2026-12-25T04:38:17+0900"
+}

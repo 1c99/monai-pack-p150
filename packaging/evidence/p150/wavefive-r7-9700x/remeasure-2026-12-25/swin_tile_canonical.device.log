@@ -1,0 +1,17 @@
+# device lines only; the full log also holds CPU timings
+# source: swin_tile_canonical.log, sha256 88d5f1a2f57372b6aae1cc6f560078fe2b1e85853d3fdc289de329d7d5297406
+# CPU timing spans removed from mixed lines; every other character copied unchanged
+# lines that hold only CPU timings are left out whole
+swin_tile 0: device 160.0 ms, host-to-host 176.9 ms, load 5.4
+swin_tile 1: device 160.1 ms, host-to-host 177.3 ms, load 5.4
+swin_tile 2: device 159.9 ms, host-to-host 176.7 ms, load 5.8
+swin_tile 3: device 160.0 ms, host-to-host 176.3 ms, load 5.8
+swin_tile 4: device 160.1 ms, host-to-host 176.7 ms, load 6.1
+{
+ "what": "swin_tile",
+ "cpu_label": "canonical",
+ "median": {
+  "device_forward_s": 0.1600198249798268,
+  "host_to_host_s": 0.1767077439581044,
+ }
+}

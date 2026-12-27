@@ -1,0 +1,65 @@
+{
+ "cpu_label": "canonical",
+ "device_forward_s": [
+  0.16005267499713227,
+  0.15992663998622447,
+  0.1601381660439074,
+  0.16039316297974437,
+  0.15988636401016265
+ ],
+ "host": {
+  "aten_cpu_capability": "AVX2",
+  "cpu": "AMD Ryzen 7 9700X 8-Core Processor",
+  "deviations": [],
+  "env": {
+   "ATEN_CPU_CAPABILITY": "avx2",
+   "MKL_CBWR": "AVX2,STRICT",
+   "MKL_NUM_THREADS": "8",
+   "OMP_NUM_THREADS": "8",
+   "ONEDNN_MAX_CPU_ISA": "AVX2"
+  },
+  "interop_threads": 16,
+  "label": "wavefive-r7-9700x",
+  "mkl": true,
+  "mkldnn": true,
+  "numpy": "1.26.4",
+  "os": "Linux 7.0.0-44-generic",
+  "python": "3.12.12",
+  "torch": "2.11.0+cpu",
+  "torch_threads": 8
+ },
+ "host_to_host_s": [
+  0.1766829450498335,
+  0.17668126104399562,
+  0.1763682349701412,
+  0.17656529397936538,
+  0.17693159903865308
+ ],
+ "loadavg": [
+  5.552734375,
+  6.0693359375,
+  6.0693359375,
+  5.9833984375,
+  6.46533203125
+ ],
+ "median": {
+  "device_forward_s": 0.16005267499713227,
+  "host_to_host_s": 0.17668126104399562
+ },
+ "note": "device fields only; the full record also holds a CPU timing",
+ "profile": "accurate",
+ "sample": "msd:spleen_7:A",
+ "shape": [
+  1,
+  1,
+  96,
+  96,
+  96
+ ],
+ "source": {
+  "file": "bench_swin_tile_canonical.json",
+  "sha256": "12c0c91d215cde10f01895f1a545420dfd0f772c088544f3e541db80adbcfd39"
+ },
+ "warmup_device_s": 1.057462744996883,
+ "what": "swin_tile"
+}

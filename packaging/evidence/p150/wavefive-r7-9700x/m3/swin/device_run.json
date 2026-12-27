@@ -1,0 +1,187 @@
+{
+ "gate": "swin",
+ "port_commit": "531a691dda62d7b515e74cf15e5bc958b69e1c7f",
+ "started": "2026-12-25T03:05:13+0900",
+ "samples": {
+  "msd:spleen_7:A": {
+   "path": "eval/cache/device/swin/msd_spleen_7_A.pt",
+   "seconds_first_call": 1.90458018402569,
+   "finite": true,
+   "tensor_sha256": {
+    "logits": "9631870ded43268aee84e692751611d53f1c2e20889ca8ad54bb8d2f83bb0616",
+    "hs4": "ec8bba727797ef0b31d91434e94a8a74e769829c03c3a3fbe56f7b1ed53049ec"
+   },
+   "shapes": {
+    "logits": [
+     1,
+     14,
+     96,
+     96,
+     96
+    ],
+    "hs4": [
+     1,
+     768,
+     3,
+     3,
+     3
+    ]
+   }
+  },
+  "msd:spleen_7:B": {
+   "path": "eval/cache/device/swin/msd_spleen_7_B.pt",
+   "seconds_first_call": 0.49412835796829313,
+   "finite": true,
+   "tensor_sha256": {
+    "logits": "acd6c3ef7d1684e73ae9107e339ce4cae55595ace7446df747f67e69cf2dae42",
+    "hs4": "a45c4a2da050aee5f34fcb6fdad0e9156c627217c21b2e391901fa13037249be"
+   },
+   "shapes": {
+    "logits": [
+     1,
+     14,
+     96,
+     96,
+     96
+    ],
+    "hs4": [
+     1,
+     768,
+     3,
+     3,
+     3
+    ]
+   }
+  },
+  "msd:spleen_11:A": {
+   "path": "eval/cache/device/swin/msd_spleen_11_A.pt",
+   "seconds_first_call": 0.5155079400283284,
+   "finite": true,
+   "tensor_sha256": {
+    "logits": "94f4372508b51dd6ba76dae609e51dd7f860ed25c7b892c649e0662570113b95",
+    "hs4": "9f7db9c2d991450c3a4b983699c394eb837172ac8d6c559d6245ce4493a9812e"
+   },
+   "shapes": {
+    "logits": [
+     1,
+     14,
+     96,
+     96,
+     96
+    ],
+    "hs4": [
+     1,
+     768,
+     3,
+     3,
+     3
+    ]
+   }
+  },
+  "msd:spleen_11:B": {
+   "path": "eval/cache/device/swin/msd_spleen_11_B.pt",
+   "seconds_first_call": 0.49824370502028614,
+   "finite": true,
+   "tensor_sha256": {
+    "logits": "fd822f5b14f20cf834d83aec7509927b56086fd02b3f7315faf634eb8ba5b0b5",
+    "hs4": "170eabf9661e45aeeb11b6124cbe142515076c5ef75e4dbc2bf22bb75c1ae44a"
+   },
+   "shapes": {
+    "logits": [
+     1,
+     14,
+     96,
+     96,
+     96
+    ],
+    "hs4": [
+     1,
+     768,
+     3,
+     3,
+     3
+    ]
+   }
+  },
+  "totalseg:s0450:A": {
+   "path": "eval/cache/device/swin/totalseg_s0450_A.pt",
+   "seconds_first_call": 0.49696725799003616,
+   "finite": true,
+   "tensor_sha256": {
+    "logits": "3f226fe24d30606b34bf6a7084f93e0d179a7fc852a7ec22dcdfeef101a163db",
+    "hs4": "980a9b99e0a3e187fec8ec5222a2b595c3aadbcc97253f24bdcbf3203d048119"
+   },
+   "shapes": {
+    "logits": [
+     1,
+     14,
+     96,
+     96,
+     96
+    ],
+    "hs4": [
+     1,
+     768,
+     3,
+     3,
+     3
+    ]
+   }
+  },
+  "totalseg:s0450:B": {
+   "path": "eval/cache/device/swin/totalseg_s0450_B.pt",
+   "seconds_first_call": 0.4917740739765577,
+   "finite": true,
+   "tensor_sha256": {
+    "logits": "9381d8988de5e6add9a54677709b42708ad67c50020a9e19a08c761943b10f89",
+    "hs4": "6286a1239cf6117569ad085e424b7417c05ff3f7dc09a98d001976aabc9becd3"
+   },
+   "shapes": {
+    "logits": [
+     1,
+     14,
+     96,
+     96,
+     96
+    ],
+    "hs4": [
+     1,
+     768,
+     3,
+     3,
+     3
+    ]
+   }
+  }
+ },
+ "profile": "accurate",
+ "finished": "2026-12-25T03:05:19+0900",
+ "host": {
+  "label": "wavefive-r7-9700x",
+  "cpu": "AMD Ryzen 7 9700X 8-Core Processor",
+  "os": "Linux 7.0.0-44-generic",
+  "python": "3.12.12",
+  "torch": "2.11.0+cpu",
+  "numpy": "1.26.4",
+  "aten_cpu_capability": "AVX512",
+  "torch_threads": 8,
+  "interop_threads": 16,
+  "mkl": true,
+  "mkldnn": true,
+  "env": {
+   "ATEN_CPU_CAPABILITY": null,
+   "MKL_CBWR": null,
+   "ONEDNN_MAX_CPU_ISA": null,
+   "OMP_NUM_THREADS": null,
+   "MKL_NUM_THREADS": null
+  },
+  "deviations": [
+   "ATEN_CPU_CAPABILITY=None",
+   "MKL_CBWR=None",
+   "ONEDNN_MAX_CPU_ISA=None",
+   "OMP_NUM_THREADS=None",
+   "MKL_NUM_THREADS=None",
+   "aten_cpu_capability=AVX512"
+  ]
+ }
+}

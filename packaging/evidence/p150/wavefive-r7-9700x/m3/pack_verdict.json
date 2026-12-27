@@ -1,0 +1,9 @@
+{
+ "verdict": "PASS",
+ "rows": 11,
+ "pass": 11,
+ "results_sha256": {
+  "swin": "7a45d95b981b44429d3d37fff7b648cce83fbeaf9f7f0179cc37adbda952c13f",
+  "lung": "2cb3c74a222172aaaf66a4aa1cbceec5cb0e741ef735c34bd348e512d81488c7"
+ }
+}

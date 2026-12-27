@@ -1,0 +1,24 @@
+{
+ "gate": "lung",
+ "sample": "totalseg:s0735:crop",
+ "outputs": {
+  "cls": {
+   "finite_device": true,
+   "finite_cpu": true,
+   "same_shape": true,
+   "elements": 112128,
+   "nrmse_device_vs_fp32": 0.0010386653141825255,
+   "max_abs_diff": 0.1188516616821289,
+   "equal_to_m3_device_run": true
+  },
+  "box": {
+   "finite_device": true,
+   "finite_cpu": true,
+   "same_shape": true,
+   "elements": 672768,
+   "nrmse_device_vs_fp32": 0.0003334422019655255,
+   "max_abs_diff": 0.0285952091217041,
+   "equal_to_m3_device_run": true
+  }
+ }
+}

@@ -1,0 +1,62 @@
+monai-pack-p150
+Copyright 2026 1c99
+
+The port code in this repository is licensed under the Apache License, Version 2.0 (see LICENSE).
+It is unofficial and is not affiliated with or endorsed by Tenstorrent, NVIDIA, Project MONAI or the MONAI
+Consortium.
+
+Research use only. Not a medical device. Not for diagnosis or treatment. Both bundles: "This is an example, not to
+be used for diagnostic purposes".
+
+Model weights (not included in this repository)
+  MONAI Model Zoo bundle swin_unetr_btcv_segmentation 0.6.0, Hugging Face MONAI/swin_unetr_btcv_segmentation,
+  commit a8d25bd111011a9876b30fd3cc9facdc9e57c496 (models/model.pt and the configs, sha256 in upstream.lock.json),
+  https://huggingface.co/MONAI/swin_unetr_btcv_segmentation, Copyright MONAI Consortium, Apache-2.0.
+  MONAI Model Zoo bundle lung_nodule_ct_detection 0.6.11, Hugging Face MONAI/lung_nodule_ct_detection,
+  commit 5d768f488cd8b73d7ed6ccac09d10ee955458b8a (models/model.pt and the configs, sha256 in upstream.lock.json),
+  https://huggingface.co/MONAI/lung_nodule_ct_detection, Copyright MONAI Consortium, Apache-2.0.
+  dev/fetch_upstream.sh downloads both at run time; they are not redistributed here. Their training data, as the
+  bundles state it: BTCV (Synapse); LUNA16 (CC BY 4.0) and LIDC-IDRI (CC BY 3.0).
+
+Third-party code used
+  tt-metal / TTNN v0.81.0-rc1 (18b718f8cc9c9f15ecec754e28489d1dc915dd81), Tenstorrent, Apache-2.0, unmodified.
+  code/tt_monai_pack/_vendor/tt_med_common/vit.py (vendored; this port's device path does not use it) is adapted from
+  tt-metal's models/experimental/depth_anything_v2/tt/model_def.py, whose header reads
+  "SPDX-FileCopyrightText: © 2025 Tenstorrent AI ULC" and "SPDX-License-Identifier: Apache-2.0".
+  MONAI 1.6.2 (https://github.com/Project-MONAI/MONAI, Copyright MONAI Consortium), Apache-2.0, a dependency: the
+  networks (SwinUNETR, RetinaNet), the detector, the inferer and the preprocessing are MONAI's own classes;
+  code/tt_monai_pack/swin_plan.py calls MONAI's window functions to build its index tables.
+  tt-med-common 0.6.0 at commit 1defb183f783e6b1941df38ab8e5b11f5110e7ae (code/tt_monai_pack/_vendor/tt_med_common),
+  the shared code of the tt-med ports, same author, Apache-2.0.
+  PyTorch, NumPy, nibabel, einops.
+
+tt-metal NOTICE (Apache-2.0 section 4(d))
+
+tt-metal
+Copyright 2026 Tenstorrent USA, Inc.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+The rest of tt-metal's NOTICE covers LLVM-derived files and third-party build dependencies that this repository does
+not include.
+
+Papers
+  Hatamizadeh et al., "Swin UNETR: Swin Transformers for Semantic Segmentation of Brain Tumors in MRI Images",
+  arXiv:2201.01266. Tang et al., "Self-Supervised Pre-Training of Swin Transformers for 3D Medical Image Analysis",
+  CVPR 2022, arXiv:2111.14791. Lin et al., "Focal Loss for Dense Object Detection" (RetinaNet), ICCV 2017,
+  arXiv:1708.02002.
+
+Data
+  No CT image, label or patient data is shipped. The gates used Medical Segmentation Decathlon Task09_Spleen
+  (CC BY-SA 4.0) and TotalSegmentator dataset CTs and masks (Wasserthal et al. 2023, CC BY 4.0), downloaded
+  separately.

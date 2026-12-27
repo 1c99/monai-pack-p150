@@ -1,0 +1,178 @@
+{
+ "cases": {
+  "msd:spleen_11": {
+   "device_volume_s": 9.35662256804062,
+   "label_agreement_vs_fp32": 0.9999405705909815,
+   "loadavg_after": 10.71142578125,
+   "loadavg_before": 9.91015625,
+   "logits_nrmse_vs_fp32": 0.004465235384586576,
+   "organ_dice_vs_fp32": {
+    "1": 0.9997278245012384,
+    "10": 0.9984143001297391,
+    "11": 0.9978324380360004,
+    "12": 0.9980379332897319,
+    "13": 0.998874296435272,
+    "2": 0.9992900792048887,
+    "3": 0.9994040862656073,
+    "4": 0.9985132322331252,
+    "5": 0.9991629464285714,
+    "6": 0.9997709094673866,
+    "7": 0.9995286988722437,
+    "8": 0.9989592059502957,
+    "9": 0.9988739515109732
+   },
+   "organ_dice_vs_fp32_mean": 0.9989530694096211,
+   "volume_shape": [
+    1,
+    272,
+    272,
+    126
+   ],
+   "windows": 50
+  },
+  "msd:spleen_7": {
+   "device_volume_s": 13.424391605018172,
+   "label_agreement_vs_fp32": 0.9999260145476105,
+   "loadavg_after": 9.5537109375,
+   "loadavg_before": 6.88037109375,
+   "logits_nrmse_vs_fp32": 0.00478900840009584,
+   "organ_dice_vs_fp32": {
+    "1": 0.9990433326810602,
+    "10": 0.995445397733291,
+    "11": 0.9975939505041247,
+    "12": 0.9992852037169406,
+    "13": 0.99581589958159,
+    "2": 0.9993123522263774,
+    "3": 0.9992536172585272,
+    "4": 0.9982120604648643,
+    "5": 0.998948966483709,
+    "6": 0.9995890609849054,
+    "7": 0.9992083818393481,
+    "8": 0.9991463067604374,
+    "9": 0.9981597019614884
+   },
+   "organ_dice_vs_fp32_mean": 0.998385710168974,
+   "volume_shape": [
+    1,
+    334,
+    334,
+    142
+   ],
+   "windows": 72
+  },
+  "totalseg:s0450": {
+   "device_volume_s": 9.017083215003368,
+   "dice_vs_totalseg_masks": {
+    "adrenal_gland_left": {
+     "device": 0.7414675767918089,
+     "fp32": 0.740392826643894
+    },
+    "adrenal_gland_right": {
+     "device": 0.8259023354564756,
+     "fp32": 0.8254867256637168
+    },
+    "aorta": {
+     "device": 0.725301459699598,
+     "fp32": 0.7240046590427784
+    },
+    "esophagus": {
+     "device": null,
+     "fp32": null
+    },
+    "gallbladder": {
+     "device": 0.8170992366412214,
+     "fp32": 0.8168125381640545
+    },
+    "inferior_vena_cava": {
+     "device": 0.8497700731134417,
+     "fp32": 0.8492588671254632
+    },
+    "kidney_left": {
+     "device": 0.7531377531377531,
+     "fp32": 0.7540138497050526
+    },
+    "kidney_right": {
+     "device": 0.929479007309196,
+     "fp32": 0.9294858854902628
+    },
+    "liver": {
+     "device": 0.9786532716110181,
+     "fp32": 0.9785786522018939
+    },
+    "pancreas": {
+     "device": 0.2921033262065823,
+     "fp32": 0.28710051682311993
+    },
+    "portal_vein_and_splenic_vein": {
+     "device": 0.333160621761658,
+     "fp32": 0.33238341968911916
+    },
+    "spleen": {
+     "device": 0.944115467007681,
+     "fp32": 0.9440878433416963
+    },
+    "stomach": {
+     "device": 0.8934755464624735,
+     "fp32": 0.89308769166721
+    }
+   },
+   "dice_vs_totalseg_mean_device": 0.756972139599909,
+   "dice_vs_totalseg_mean_fp32": 0.7562244562965218,
+   "label_agreement_vs_fp32": 0.9999353531950482,
+   "loadavg_after": 10.5986328125,
+   "loadavg_before": 10.81494140625,
+   "logits_nrmse_vs_fp32": 0.004655548271588698,
+   "organ_dice_vs_fp32": {
+    "1": 0.9994821219490228,
+    "10": 0.9956390472995639,
+    "11": 0.9925179856115108,
+    "12": 0.9995706311721769,
+    "13": 0.9978339350180505,
+    "2": 0.9995798380203127,
+    "3": 0.9985924785572905,
+    "4": 0.9987944544906571,
+    "5": null,
+    "6": 0.9997285247407933,
+    "7": 0.9991727868451529,
+    "8": 0.9986645044357532,
+    "9": 0.9979578500245058
+   },
+   "organ_dice_vs_fp32_mean": 0.9981278465137325,
+   "volume_shape": [
+    1,
+    213,
+    213,
+    179
+   ],
+   "windows": 48
+  }
+ },
+ "cpu_label": "canonical",
+ "host": {
+  "aten_cpu_capability": "AVX2",
+  "cpu": "AMD Ryzen 7 9700X 8-Core Processor",
+  "deviations": [],
+  "env": {
+   "ATEN_CPU_CAPABILITY": "avx2",
+   "MKL_CBWR": "AVX2,STRICT",
+   "MKL_NUM_THREADS": "8",
+   "OMP_NUM_THREADS": "8",
+   "ONEDNN_MAX_CPU_ISA": "AVX2"
+  },
+  "interop_threads": 16,
+  "label": "wavefive-r7-9700x",
+  "mkl": true,
+  "mkldnn": true,
+  "numpy": "1.26.4",
+  "os": "Linux 7.0.0-44-generic",
+  "python": "3.12.12",
+  "torch": "2.11.0+cpu",
+  "torch_threads": 8
+ },
+ "note": "device and agreement fields only; cpu_fp32_volume_s (a CPU time per case) is left out and stays in the full record",
+ "profile": "accurate",
+ "source": {
+  "file": "volumes_canonical.json",
+  "sha256": "722de4a825f180756494e804a8d2acf05ebe907756e78e8df9346f7ffafd0e32"
+ }
+}

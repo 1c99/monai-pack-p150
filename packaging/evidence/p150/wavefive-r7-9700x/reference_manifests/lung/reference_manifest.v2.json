@@ -1,0 +1,246 @@
+{
+ "schema": "tt-med/reference-manifest/v2",
+ "port": "monai-pack-p150/lung",
+ "port_commit": "1273bd436c5313275a545891e597481696354e93",
+ "host": {
+  "label": "wavefive-r7-9700x",
+  "cpu": "AMD Ryzen 7 9700X 8-Core Processor",
+  "os": "Linux 7.0.0-44-generic",
+  "python": "3.12.12",
+  "torch": "2.11.0+cpu",
+  "numpy": "1.26.4",
+  "aten_cpu_capability": "AVX2",
+  "torch_threads": 8,
+  "interop_threads": 16,
+  "mkl": true,
+  "mkldnn": true,
+  "env": {
+   "ATEN_CPU_CAPABILITY": "avx2",
+   "MKL_CBWR": "AVX2,STRICT",
+   "ONEDNN_MAX_CPU_ISA": "AVX2",
+   "OMP_NUM_THREADS": "8",
+   "MKL_NUM_THREADS": "8"
+  },
+  "deviations": []
+ },
+ "entries": [
+  {
+   "role": "fp32",
+   "sample": "totalseg:s0735:crop:cls",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/lung/fp32/totalseg_s0735_crop.pt",
+   "sha256": "f0695abcfdc73d83956a8b779969e3f3aae173a39e136ee154cbe99e545dc5c3",
+   "bytes": 3142693,
+   "tensor_sha256": "1396042b205ffa3bebac9551c88615a2b5b90fd6ef080eb773be0d02cffb1cd6"
+  },
+  {
+   "role": "fp32",
+   "sample": "totalseg:s0735:crop:box",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/lung/fp32/totalseg_s0735_crop.pt",
+   "sha256": "f0695abcfdc73d83956a8b779969e3f3aae173a39e136ee154cbe99e545dc5c3",
+   "bytes": 3142693,
+   "tensor_sha256": "b4b59c119c3720834942a38e0de73ee920fb4daa80157612f09cd1a758ec3ac6"
+  },
+  {
+   "role": "fp32",
+   "sample": "totalseg:s0802:crop:cls",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/lung/fp32/totalseg_s0802_crop.pt",
+   "sha256": "cbdaa418511bc3dcf21c9266b669c48714104629577bb95c0a04ef667d371402",
+   "bytes": 3142693,
+   "tensor_sha256": "65a9b79ad792a336a3102d54fc6a53905a4c0f830728ca0564dccf002e1990e0"
+  },
+  {
+   "role": "fp32",
+   "sample": "totalseg:s0802:crop:box",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/lung/fp32/totalseg_s0802_crop.pt",
+   "sha256": "cbdaa418511bc3dcf21c9266b669c48714104629577bb95c0a04ef667d371402",
+   "bytes": 3142693,
+   "tensor_sha256": "00bbf98a5d242740dcc3c8f9cf41b7f15b24361dc5f54bce940f00d0b5ff932c"
+  },
+  {
+   "role": "fp32",
+   "sample": "totalseg:s0829:crop:cls",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/lung/fp32/totalseg_s0829_crop.pt",
+   "sha256": "07eec98265bfefc1e65e6dcc5e3609dd917eaac614b28242daab9b7c9337366a",
+   "bytes": 3142693,
+   "tensor_sha256": "c5852c81f65bb0981eef5b53af56f97915400f94b53fbdaf152178e563d4bfc2"
+  },
+  {
+   "role": "fp32",
+   "sample": "totalseg:s0829:crop:box",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/lung/fp32/totalseg_s0829_crop.pt",
+   "sha256": "07eec98265bfefc1e65e6dcc5e3609dd917eaac614b28242daab9b7c9337366a",
+   "bytes": 3142693,
+   "tensor_sha256": "97f0c090b0c8b33b71b4a68fb7b3011ab53f52d606ce2aba14a375eac2d0c5c8"
+  },
+  {
+   "role": "fp32",
+   "sample": "totalseg:s1176:crop:cls",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/lung/fp32/totalseg_s1176_crop.pt",
+   "sha256": "af14ea0ca8f6c6816c7845c37b1a9e323d6bd40f9fb4a97dc05b62babfee4cc2",
+   "bytes": 3142693,
+   "tensor_sha256": "baf53bc38b958828f3ebf9790999d46a2d7c82f64d0cf2af81fe5473bb147b9d"
+  },
+  {
+   "role": "fp32",
+   "sample": "totalseg:s1176:crop:box",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/lung/fp32/totalseg_s1176_crop.pt",
+   "sha256": "af14ea0ca8f6c6816c7845c37b1a9e323d6bd40f9fb4a97dc05b62babfee4cc2",
+   "bytes": 3142693,
+   "tensor_sha256": "a8c44d142388472cd7b4144009c7774cbb1718f88ead9f02858ad8acdb086f01"
+  },
+  {
+   "role": "bf16",
+   "sample": "totalseg:s0735:crop:cls",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/lung/bf16/totalseg_s0735_crop.pt",
+   "sha256": "83ccbca9e967715b3402099011d072c37041455b4205675dd863c33ab46332a1",
+   "bytes": 3142693,
+   "tensor_sha256": "741f3cdd40ffb1baf0bf702564a4cbad38bf3298ede2b89ad5d4c89a62284008"
+  },
+  {
+   "role": "bf16",
+   "sample": "totalseg:s0735:crop:box",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/lung/bf16/totalseg_s0735_crop.pt",
+   "sha256": "83ccbca9e967715b3402099011d072c37041455b4205675dd863c33ab46332a1",
+   "bytes": 3142693,
+   "tensor_sha256": "29613d0797cdc21fab6ac9edc9a14c4abcdf8259eafed2bb686a72a8644a91b0"
+  },
+  {
+   "role": "bf16",
+   "sample": "totalseg:s0802:crop:cls",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/lung/bf16/totalseg_s0802_crop.pt",
+   "sha256": "5c710306c973043dd0501a59a2ee8d2e8442159832d692ea1c11e76dd10aab13",
+   "bytes": 3142693,
+   "tensor_sha256": "eeb1b24a244c4cc6f64dad98ac1b7eceb322f4f5c14c3e8588bb7d1e2168750d"
+  },
+  {
+   "role": "bf16",
+   "sample": "totalseg:s0802:crop:box",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/lung/bf16/totalseg_s0802_crop.pt",
+   "sha256": "5c710306c973043dd0501a59a2ee8d2e8442159832d692ea1c11e76dd10aab13",
+   "bytes": 3142693,
+   "tensor_sha256": "e9e7dcb8ecffd10c94e233f5e96e811b289e56c6066c8de2fbe304a85b6f42f8"
+  },
+  {
+   "role": "bf16",
+   "sample": "totalseg:s0829:crop:cls",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/lung/bf16/totalseg_s0829_crop.pt",
+   "sha256": "56527dbbc6828917a1d6a1c78a6768ab8fcb6a9416d1394ad860e539c9e64be1",
+   "bytes": 3142693,
+   "tensor_sha256": "38003d68c3f5cd63e1e37e799535933952fbc491652a8811622d9cec5ccc7ac7"
+  },
+  {
+   "role": "bf16",
+   "sample": "totalseg:s0829:crop:box",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/lung/bf16/totalseg_s0829_crop.pt",
+   "sha256": "56527dbbc6828917a1d6a1c78a6768ab8fcb6a9416d1394ad860e539c9e64be1",
+   "bytes": 3142693,
+   "tensor_sha256": "25874c861fe78a7174f620d6b9c6a7181a9eadfe3eb702c1b7605fdbc73da419"
+  },
+  {
+   "role": "bf16",
+   "sample": "totalseg:s1176:crop:cls",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/lung/bf16/totalseg_s1176_crop.pt",
+   "sha256": "909da27da299848bd16a5ca8646f9a3761935b373bd27fd6426ce581c5c11116",
+   "bytes": 3142693,
+   "tensor_sha256": "06a7634cf79575f5b8e4f5f28aabd1cfd50a4ea741a44ebe26afdcd7bd1037e2"
+  },
+  {
+   "role": "bf16",
+   "sample": "totalseg:s1176:crop:box",
+   "split": "gate",
+   "status": "ok",
+   "path": "eval/cache/refs/lung/bf16/totalseg_s1176_crop.pt",
+   "sha256": "909da27da299848bd16a5ca8646f9a3761935b373bd27fd6426ce581c5c11116",
+   "bytes": 3142693,
+   "tensor_sha256": "9897ac7a7b9f3fc8567945ec07eebbdec35bb07c44d78a0e7a4e5ef6bc0578bf"
+  }
+ ],
+ "seconds": {
+  "fp32": {
+   "totalseg:s0735:crop": 5.680788617988583,
+   "totalseg:s0802:crop": 5.812707565026358,
+   "totalseg:s0829:crop": 6.268669280980248,
+   "totalseg:s1176:crop": 5.492111634986941
+  },
+  "bf16": {
+   "totalseg:s0735:crop": 3235.8976614809944,
+   "totalseg:s0802:crop": 3304.5140556879924,
+   "totalseg:s0829:crop": 3019.3376321370015,
+   "totalseg:s1176:crop": 2904.567813138012
+  }
+ },
+ "hosts": {
+  "fp32": {
+   "label": "wavefive-r7-9700x",
+   "cpu": "AMD Ryzen 7 9700X 8-Core Processor",
+   "os": "Linux 7.0.0-44-generic",
+   "python": "3.12.12",
+   "torch": "2.11.0+cpu",
+   "numpy": "1.26.4",
+   "aten_cpu_capability": "AVX2",
+   "torch_threads": 8,
+   "interop_threads": 16,
+   "mkl": true,
+   "mkldnn": true,
+   "env": {
+    "ATEN_CPU_CAPABILITY": "avx2",
+    "MKL_CBWR": "AVX2,STRICT",
+    "ONEDNN_MAX_CPU_ISA": "AVX2",
+    "OMP_NUM_THREADS": "8",
+    "MKL_NUM_THREADS": "8"
+   },
+   "deviations": []
+  },
+  "bf16": {
+   "label": "wavefive-r7-9700x",
+   "cpu": "AMD Ryzen 7 9700X 8-Core Processor",
+   "os": "Linux 7.0.0-44-generic",
+   "python": "3.12.12",
+   "torch": "2.11.0+cpu",
+   "numpy": "1.26.4",
+   "aten_cpu_capability": "AVX2",
+   "torch_threads": 8,
+   "interop_threads": 16,
+   "mkl": true,
+   "mkldnn": true,
+   "env": {
+    "ATEN_CPU_CAPABILITY": "avx2",
+    "MKL_CBWR": "AVX2,STRICT",
+    "ONEDNN_MAX_CPU_ISA": "AVX2",
+    "OMP_NUM_THREADS": "8",
+    "MKL_NUM_THREADS": "8"
+   },
+   "deviations": []
+  }
+ }
+}

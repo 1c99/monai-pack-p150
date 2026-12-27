@@ -1,0 +1,265 @@
+{
+ "gate": "lung",
+ "port_commit": "15887fa7381ed49df4614d397004548a13019199",
+ "started": "2026-12-25T04:37:27+0900",
+ "samples": {
+  "totalseg:s0735:crop": {
+   "path": "eval/cache/device/lung/totalseg_s0735_crop.pt",
+   "seconds_first_call": 42.11596952896798,
+   "finite": true,
+   "tensor_sha256": {
+    "cls": "ae05a70cb36cd63088e44507d4d5f7763aac9f6a62683ab22d0f78b32ed3eaf7",
+    "box": "bab8aa0d25974057279ed09379d8532097fcbf41e48929b874db6b3283c1008f"
+   },
+   "shapes": {
+    "cls": [
+     [
+      1,
+      3,
+      32,
+      32,
+      32
+     ],
+     [
+      1,
+      3,
+      16,
+      16,
+      16
+     ],
+     [
+      1,
+      3,
+      8,
+      8,
+      8
+     ]
+    ],
+    "box": [
+     [
+      1,
+      18,
+      32,
+      32,
+      32
+     ],
+     [
+      1,
+      18,
+      16,
+      16,
+      16
+     ],
+     [
+      1,
+      18,
+      8,
+      8,
+      8
+     ]
+    ]
+   }
+  },
+  "totalseg:s0802:crop": {
+   "path": "eval/cache/device/lung/totalseg_s0802_crop.pt",
+   "seconds_first_call": 0.0807546770083718,
+   "finite": true,
+   "tensor_sha256": {
+    "cls": "17bf343a60cc820d59edbed36dd49e81d34727a251757750adbf0b1a05daa16b",
+    "box": "0d55f99e9b9426afcbb2bf4e78eaca98ac2953d0dea26e34fae414fe6047dd92"
+   },
+   "shapes": {
+    "cls": [
+     [
+      1,
+      3,
+      32,
+      32,
+      32
+     ],
+     [
+      1,
+      3,
+      16,
+      16,
+      16
+     ],
+     [
+      1,
+      3,
+      8,
+      8,
+      8
+     ]
+    ],
+    "box": [
+     [
+      1,
+      18,
+      32,
+      32,
+      32
+     ],
+     [
+      1,
+      18,
+      16,
+      16,
+      16
+     ],
+     [
+      1,
+      18,
+      8,
+      8,
+      8
+     ]
+    ]
+   }
+  },
+  "totalseg:s0829:crop": {
+   "path": "eval/cache/device/lung/totalseg_s0829_crop.pt",
+   "seconds_first_call": 0.08215054898755625,
+   "finite": true,
+   "tensor_sha256": {
+    "cls": "4dbee9c45306ff1bdd8da0d79ca8cec3777a3e65853d4b905e5b335b20db22a3",
+    "box": "7920ea3e6c642d341eb48914d2b5db0522ff28eb18b201220c9c99780520d18d"
+   },
+   "shapes": {
+    "cls": [
+     [
+      1,
+      3,
+      32,
+      32,
+      32
+     ],
+     [
+      1,
+      3,
+      16,
+      16,
+      16
+     ],
+     [
+      1,
+      3,
+      8,
+      8,
+      8
+     ]
+    ],
+    "box": [
+     [
+      1,
+      18,
+      32,
+      32,
+      32
+     ],
+     [
+      1,
+      18,
+      16,
+      16,
+      16
+     ],
+     [
+      1,
+      18,
+      8,
+      8,
+      8
+     ]
+    ]
+   }
+  },
+  "totalseg:s1176:crop": {
+   "path": "eval/cache/device/lung/totalseg_s1176_crop.pt",
+   "seconds_first_call": 0.07955205795587972,
+   "finite": true,
+   "tensor_sha256": {
+    "cls": "f8412eff280a41ac7d015e4c53fd6d9d54e335f0f6587f8f497a225ce79751fc",
+    "box": "a359df3ec35fc82b5d04726ff1a40c7a21b251d9149e69ad5b5888288c05c091"
+   },
+   "shapes": {
+    "cls": [
+     [
+      1,
+      3,
+      32,
+      32,
+      32
+     ],
+     [
+      1,
+      3,
+      16,
+      16,
+      16
+     ],
+     [
+      1,
+      3,
+      8,
+      8,
+      8
+     ]
+    ],
+    "box": [
+     [
+      1,
+      18,
+      32,
+      32,
+      32
+     ],
+     [
+      1,
+      18,
+      16,
+      16,
+      16
+     ],
+     [
+      1,
+      18,
+      8,
+      8,
+      8
+     ]
+    ]
+   }
+  }
+ },
+ "profile": "accurate",
+ "finished": "2026-12-25T04:38:14+0900",
+ "host": {
+  "label": "wavefive-r7-9700x",
+  "cpu": "AMD Ryzen 7 9700X 8-Core Processor",
+  "os": "Linux 7.0.0-44-generic",
+  "python": "3.12.12",
+  "torch": "2.11.0+cpu",
+  "numpy": "1.26.4",
+  "aten_cpu_capability": "AVX512",
+  "torch_threads": 8,
+  "interop_threads": 16,
+  "mkl": true,
+  "mkldnn": true,
+  "env": {
+   "ATEN_CPU_CAPABILITY": null,
+   "MKL_CBWR": null,
+   "ONEDNN_MAX_CPU_ISA": null,
+   "OMP_NUM_THREADS": null,
+   "MKL_NUM_THREADS": null
+  },
+  "deviations": [
+   "ATEN_CPU_CAPABILITY=None",
+   "MKL_CBWR=None",
+   "ONEDNN_MAX_CPU_ISA=None",
+   "OMP_NUM_THREADS=None",
+   "MKL_NUM_THREADS=None",
+   "aten_cpu_capability=AVX512"
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+# the pinned MONAI bundles (configs, weights); fetched by dev/fetch_upstream.sh, sha256 in upstream.lock.json
+/refs/
+*.pt
+*.ts
+*.safetensors
+*.npz
+*.npy
+*.nii.gz
+eval/cache/
+generated/

@@ -1,0 +1,72 @@
+{
+ "cpu_label": "torch defaults (ATEN_CPU_CAPABILITY=None, MKL_CBWR=None, ONEDNN_MAX_CPU_ISA=None, OMP_NUM_THREADS=None, MKL_NUM_THREADS=None, aten_cpu_capability=AVX512)",
+ "device_forward_s": [
+  0.0627586769987829,
+  0.06264836102491245,
+  0.06274753605248407,
+  0.06287207902641967,
+  0.06278769101481885
+ ],
+ "host": {
+  "aten_cpu_capability": "AVX512",
+  "cpu": "AMD Ryzen 7 9700X 8-Core Processor",
+  "deviations": [
+   "ATEN_CPU_CAPABILITY=None",
+   "MKL_CBWR=None",
+   "ONEDNN_MAX_CPU_ISA=None",
+   "OMP_NUM_THREADS=None",
+   "MKL_NUM_THREADS=None",
+   "aten_cpu_capability=AVX512"
+  ],
+  "env": {
+   "ATEN_CPU_CAPABILITY": null,
+   "MKL_CBWR": null,
+   "MKL_NUM_THREADS": null,
+   "OMP_NUM_THREADS": null,
+   "ONEDNN_MAX_CPU_ISA": null
+  },
+  "interop_threads": 16,
+  "label": "wavefive-r7-9700x",
+  "mkl": true,
+  "mkldnn": true,
+  "numpy": "1.26.4",
+  "os": "Linux 7.0.0-44-generic",
+  "python": "3.12.12",
+  "torch": "2.11.0+cpu",
+  "torch_threads": 8
+ },
+ "host_to_host_s": [
+  0.08112832601182163,
+  0.07734094897750765,
+  0.07724318699911237,
+  0.07826090999878943,
+  0.07778761495137587
+ ],
+ "loadavg": [
+  8.818359375,
+  8.9931640625,
+  8.9931640625,
+  8.9931640625,
+  10.03515625
+ ],
+ "median": {
+  "device_forward_s": 0.0627586769987829,
+  "host_to_host_s": 0.07778761495137587
+ },
+ "note": "device fields only; the full record also holds a CPU timing",
+ "profile": "accurate",
+ "sample": "totalseg:s0735:crop",
+ "shape": [
+  1,
+  1,
+  128,
+  128,
+  64
+ ],
+ "source": {
+  "file": "bench_lung_crop_plain.json",
+  "sha256": "fc945dcc90c599e8284870d5122e7257b6579a59a5e557a05c13a70bde9ec9bb"
+ },
+ "warmup_device_s": 0.6183518209727481,
+ "what": "lung_crop"
+}

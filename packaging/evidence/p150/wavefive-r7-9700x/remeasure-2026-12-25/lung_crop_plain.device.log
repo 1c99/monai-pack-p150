@@ -1,0 +1,17 @@
+# device lines only; the full log also holds CPU timings
+# source: lung_crop_plain.log, sha256 444fd8d2bc61a5cbba88c268e997bb911fa7c883f8a4039408f8957af6571bbd
+# CPU timing spans removed from mixed lines; every other character copied unchanged
+# lines that hold only CPU timings are left out whole
+lung_crop 0: device 62.7 ms, host-to-host 77.0 ms, load 5.4
+lung_crop 1: device 62.6 ms, host-to-host 77.0 ms, load 5.1
+lung_crop 2: device 62.7 ms, host-to-host 77.1 ms, load 5.1
+lung_crop 3: device 62.7 ms, host-to-host 77.0 ms, load 5.1
+lung_crop 4: device 62.6 ms, host-to-host 77.1 ms, load 5.5
+{
+ "what": "lung_crop",
+ "cpu_label": "torch defaults (ATEN_CPU_CAPABILITY=None, MKL_CBWR=None, ONEDNN_MAX_CPU_ISA=None, OMP_NUM_THREADS=None, MKL_NUM_THREADS=None, aten_cpu_capability=AVX512)",
+ "median": {
+  "device_forward_s": 0.06269085500389338,
+  "host_to_host_s": 0.07703475398011506,
+ }
+}

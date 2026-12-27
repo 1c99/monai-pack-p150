@@ -1,0 +1,107 @@
+{
+ "gate": "swin",
+ "verdict": "PASS",
+ "port_commit_device": "531a691dda62d7b515e74cf15e5bc958b69e1c7f",
+ "port_commit_refs": "1273bd436c5313275a545891e597481696354e93",
+ "manifest_problems": [],
+ "device_problem": null,
+ "device_metrics": {
+  "logits_pcc": 0.999982267909131,
+  "logits_nrmse": 0.006130345118308954,
+  "hs4_pcc": 0.9999958607108381,
+  "hs4_nrmse": 0.0028773238136168278,
+  "label_agreement": 0.9996678858627508,
+  "organ_dice": 0.9976520982349395
+ },
+ "bf16_metrics": {
+  "logits_pcc": 0.9999769818507435,
+  "logits_nrmse": 0.006817774180646765,
+  "hs4_pcc": 0.9999906166913874,
+  "hs4_nrmse": 0.004332019412675061,
+  "label_agreement": 0.9995497715326003,
+  "organ_dice": 0.9961352308485547
+ },
+ "rows": [
+  {
+   "key": "swin/accurate/gate/logits_pcc",
+   "verdict": "PASS",
+   "type": "similarity",
+   "d_device": 1.773209086897154e-05,
+   "e_ref": 2.3018149256537335e-05,
+   "bound": 4.4527223884806e-05,
+   "reason": "d_device 1.77321e-05 <= 1.5 * 2.30181e-05 + 1e-05"
+  },
+  {
+   "key": "swin/accurate/gate/logits_nrmse",
+   "verdict": "PASS",
+   "type": "relative_error",
+   "d_device": 0.006130345118308954,
+   "e_ref": 0.006817774180646765,
+   "bound": 0.012226661270970147,
+   "reason": "d_device 0.00613035 <= 1.5 * 0.00681777 + 0.002"
+  },
+  {
+   "key": "swin/accurate/gate/hs4_pcc",
+   "verdict": "PASS",
+   "type": "similarity",
+   "d_device": 4.139289161875226e-06,
+   "e_ref": 9.383308612553876e-06,
+   "bound": 2.4074962918830813e-05,
+   "reason": "d_device 4.13929e-06 <= 1.5 * 9.38331e-06 + 1e-05"
+  },
+  {
+   "key": "swin/accurate/gate/hs4_nrmse",
+   "verdict": "PASS",
+   "type": "relative_error",
+   "d_device": 0.0028773238136168278,
+   "e_ref": 0.004332019412675061,
+   "bound": 0.008498029119012592,
+   "reason": "d_device 0.00287732 <= 1.5 * 0.00433202 + 0.002"
+  },
+  {
+   "key": "swin/accurate/gate/label_agreement",
+   "verdict": "PASS",
+   "type": "agreement",
+   "d_device": 0.00033211413724920646,
+   "e_ref": 0.000450228467399727,
+   "bound": 0.0016753427010995905,
+   "reason": "d_device 0.000332114 <= 1.5 * 0.000450228 + 0.001"
+  },
+  {
+   "key": "swin/accurate/gate/organ_dice",
+   "verdict": "PASS",
+   "type": "agreement",
+   "d_device": 0.0023479017650605005,
+   "e_ref": 0.003864769151445291,
+   "bound": 0.006797153727167936,
+   "reason": "d_device 0.0023479 <= 1.5 * 0.00386477 + 0.001"
+  }
+ ],
+ "refs": {
+  "logits": {
+   "fp32": {
+    "status": "ok",
+    "tensor_sha256": "213dac6d0951abc615ccbd25eac00a39dc3303fbf15ef4a2d2b8f7b84943bb9e",
+    "reason": ""
+   },
+   "bf16": {
+    "status": "ok",
+    "tensor_sha256": "4e6ec0ca95511a46e9b83ed1967c899e77464d73478cc35b13c03a400d8199ca",
+    "reason": ""
+   }
+  },
+  "hs4": {
+   "fp32": {
+    "status": "ok",
+    "tensor_sha256": "10c280b882d7569584cc2c1d3d3e2c9fdffd7e950485c5967346f0d20a1987b0",
+    "reason": ""
+   },
+   "bf16": {
+    "status": "ok",
+    "tensor_sha256": "3b5bf5219646431efcdadaff6a453fefa0c170dc22a51433be485ab8fd2e307a",
+    "reason": ""
+   }
+  }
+ },
+ "scored": "2026-12-25T03:05:39+0900"
+}

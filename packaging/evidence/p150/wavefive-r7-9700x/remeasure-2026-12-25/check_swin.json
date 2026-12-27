@@ -1,0 +1,16 @@
+{
+ "gate": "swin",
+ "sample": "msd:spleen_7:A",
+ "outputs": {
+  "logits": {
+   "finite_device": true,
+   "finite_cpu": true,
+   "same_shape": true,
+   "elements": 12386304,
+   "nrmse_device_vs_fp32": 0.0006061627628630164,
+   "max_abs_diff": 0.33487892150878906,
+   "equal_to_m3_device_run": true
+  }
+ },
+ "label_agreement_device_vs_fp32": 0.9994936585426331
+}

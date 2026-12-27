@@ -1,0 +1,17 @@
+# device lines only; the full log also holds CPU timings
+# source: lung_crop_canonical.log, sha256 53492c271531aeffb410436a2f8158310fe8b8cbc603f4d0159567def6b697bb
+# CPU timing spans removed from mixed lines; every other character copied unchanged
+# lines that hold only CPU timings are left out whole
+lung_crop 0: device 62.7 ms, host-to-host 80.8 ms, load 4.7
+lung_crop 1: device 62.7 ms, host-to-host 79.4 ms, load 5.1
+lung_crop 2: device 62.8 ms, host-to-host 79.7 ms, load 5.1
+lung_crop 3: device 62.7 ms, host-to-host 79.5 ms, load 5.5
+lung_crop 4: device 62.7 ms, host-to-host 79.3 ms, load 5.5
+{
+ "what": "lung_crop",
+ "cpu_label": "canonical",
+ "median": {
+  "device_forward_s": 0.06272156303748488,
+  "host_to_host_s": 0.07954026199877262,
+ }
+}

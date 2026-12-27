@@ -1,0 +1,15 @@
+start 2026-12-25T04:37:20+09:00 gate lung head 15887fa7381ed49df4614d397004548a13019199
+2026-12-25 04:37:20 waiting for: flock ~/.p150.lock
+lung totalseg:s0735:crop 42.12 s
+lung totalseg:s0802:crop 0.08 s
+lung totalseg:s0829:crop 0.08 s
+lung totalseg:s1176:crop 0.08 s
+packaging/evidence/p150/wavefive-r7-9700x/m3/lung/device_run.json
+device rc=0 2026-12-25T04:38:16+09:00
+gate lung: PASS
+  lung/accurate/gate/cls_logits_pcc        PASS         d=4.719e-05 e=2.691e-05 bound=5.036e-05 d_device 4.71902e-05 <= 1.5 * 2.6909e-05 + 1e-05
+  lung/accurate/gate/cls_logits_nrmse      PASS         d=0.01133 e=0.008729 bound=0.01509 d_device 0.0113315 <= 1.5 * 0.00872855 + 0.002
+  lung/accurate/gate/box_reg_pcc           PASS         d=2.387e-05 e=9.268e-06 bound=2.39e-05 d_device 2.38698e-05 <= 1.5 * 9.26759e-06 + 1e-05
+  lung/accurate/gate/box_reg_nrmse         PASS         d=0.007647 e=0.004352 bound=0.008527 d_device 0.0076472 <= 1.5 * 0.00435156 + 0.002
+  lung/accurate/gate/top100_prob_abs_err   PASS         d=0.001607 e=0.001614 bound=0.00442 d_device 0.00160667 <= 1.5 * 0.00161364 + 0.002
+score rc=0 2026-12-25T04:38:17+09:00
